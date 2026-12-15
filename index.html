@@ -40,6 +40,27 @@
       margin: 0 auto;
     }
 
+    /* Language Switching via Radio Inputs (works without JS) + JS Hash Sync */
+    .lang-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #lang-de:checked ~ .container .lang-en {
+      display: none !important;
+    }
+
+    #lang-en:checked ~ .container .lang-de {
+      display: none !important;
+    }
+
+    #lang-de:checked ~ .container label[for="lang-de"],
+    #lang-en:checked ~ .container label[for="lang-en"] {
+      background: var(--cyan-accent);
+      color: var(--bg-midnight);
+    }
+
     /* Top Bar */
     .top-bar {
       display: flex;
@@ -64,7 +85,6 @@
       border-radius: 999px;
       font-size: 0.85rem;
       font-weight: 700;
-      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
     .nav-pill:hover {
@@ -81,20 +101,13 @@
     }
 
     .lang-btn {
-      background: transparent;
-      border: none;
       color: var(--text-secondary);
       font-weight: 800;
       font-size: 0.8rem;
       padding: 5px 12px;
       border-radius: 7px;
       cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .lang-btn.active {
-      background: var(--cyan-accent);
-      color: var(--bg-midnight);
+      user-select: none;
     }
 
     /* Header */
@@ -119,9 +132,7 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      font-size: 2rem;
-      color: var(--lime-accent);
-      box-shadow: 0 0 24px rgba(0, 229, 255, 0.15);
+      object-fit: cover;
     }
 
     .hero-text h1 {
@@ -166,9 +177,6 @@
       font-size: 1.25rem;
       font-weight: 800;
       margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
     }
 
     .card h3 {
@@ -229,12 +237,6 @@
       padding: 10px 18px;
       border-radius: 12px;
       border: 2px solid var(--cyan-accent);
-      transition: transform 0.12s ease, opacity 0.12s ease;
-    }
-
-    .contact-btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
     }
 
     /* FAQ Accordion */
@@ -281,108 +283,4 @@
     .highlight-pill {
       display: inline-block;
       background: rgba(166, 255, 0, 0.14);
-      border: 1px solid rgba(166, 255, 0, 0.45);
-      color: var(--lime-accent);
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 4px 10px;
-      border-radius: 8px;
-      margin-bottom: 10px;
-    }
-
-    footer {
-      margin-top: 36px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.84rem;
-    }
-
-    .hidden {
-      display: none;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <!-- Navigation & Language Switcher -->
-    <div class="top-bar">
-      <nav class="nav-links">
-        <a href="#support" class="nav-pill" data-de="Support & Hilfe" data-en="Support & Help">Support &amp; Hilfe</a>
-        <a href="#privacy" class="nav-pill" data-de="Datenschutz" data-en="Privacy Policy">Datenschutz</a>
-      </nav>
-
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn active" id="btn-de" onclick="setLang('de')">DE</button>
-        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
-      </div>
-    </div>
-
-    <!-- Header -->
-    <header class="hero">
-      <img src="FlashDrillLogo.png" alt="FlashDrill Logo" class="logo-badge" style="object-fit: cover; padding: 0;" />
-      <div class="hero-text">
-        <h1>FlashDrill</h1>
-        <span class="subtitle-badge"
-              data-de="INDIVIDUAL- &amp; REAKTIONSTRAINER"
-              data-en="SOLO REACTION &amp; CUE TRAINER">
-          INDIVIDUAL- &amp; REAKTIONSTRAINER
-        </span>
-      </div>
-    </header>
-
-    <!-- ==================== GERMAN CONTENT ==================== -->
-    <main id="content-de">
-      <div class="section-label" id="support">SUPPORT &amp; HILFE</div>
-      <section class="card">
-        <h2>App-Support &amp; Kontakt</h2>
-        <p>
-          Du hast Fragen zu <strong>FlashDrill</strong>, Feedback zu neuen Funktionen oder benötigst Unterstützung bei der Einrichtung deines Trainings? Schreib mir gerne direkt eine E-Mail.
-        </p>
-
-        <div class="contact-box">
-          <div>
-            <strong>Direkter Entwickler-Support</strong><br />
-            <span style="color: var(--text-secondary); font-size: 0.9rem;">Thomas Brokelmann · Antwort in der Regel innerhalb von 24–48 Stunden</span>
-          </div>
-          <!-- TODO: Eigene Support-E-Mail-Adresse eintragen -->
-          <a class="contact-btn" href="mailto:tbrokelmann@gmail.com?subject=FlashDrill%20Support">tbrokelmann@gmail.com</a>
-        </div>
-
-        <h3>Häufige Fragen (FAQ)</h3>
-
-        <details>
-          <summary>Wie funktioniert der Bewegungstrigger mit der Frontkamera?</summary>
-          <p>
-            Wähle unter <em>TIMING &amp; AUSLÖSER</em> den Modus <strong>Bewegung</strong>. Sobald du dich vor der Frontkamera bewegst oder winkst, erkennt die App die Veränderung im Bild und schaltet automatisch zum nächsten Reiz weiter. Nach Abschluss des Drills wird deine durchschnittliche Reaktionszeit angezeigt. Achte auf gute Beleuchtung und einen ruhigen Hintergrund.
-          </p>
-        </details>
-
-        <details>
-          <summary>Wie kann ich FlashDrill auf einem Fernseher oder Monitor anzeigen?</summary>
-          <p>
-            Aktiviere auf deinem iPhone oder iPad im Kontrollzentrum die <strong>Bildschirmsynchronisierung (AirPlay)</strong> oder verbinde dein Gerät per Kabel mit einem Monitor oder Beamer. Der aktive Reiz-Bildschirm wird dabei 1:1 großflächig gespiegelt.
-          </p>
-        </details>
-
-        <details>
-          <summary>Wie passe ich die Farbe von Zahlen und Pfeilen an?</summary>
-          <p>
-            Unter <em>ZAHLEN &amp; RICHTUNGEN</em> kannst du unter <strong>Farbe für Zahlen &amp; Pfeile</strong> zwischen <em>Auto</em> (automatischer Kontrast), <em>Weiß</em> und <em>Schwarz</em> wählen – ideal für sehr helle oder individuelle Hintergrundfarben.
-          </p>
-        </details>
-
-        <details>
-          <summary>Wie lösche ich eigene Farben oder gespeicherte Drills?</summary>
-          <p>
-            Tippe über den Farben bzw. gespeicherten Drills auf <strong>Bearbeiten</strong> (oder halte das jeweilige Element kurz gedrückt), um eigene Farbfelder oder gespeicherte Drill-Setups wieder zu entfernen.
-          </p>
-        </details>
-      </section>
-
-      <div class="section-label" id="privacy">DATENSCHUTZERKLÄRUNG</div>
-      <section class="card">
-        <h2>Datenschutzerklärung für FlashDrill</h2>
-        <span class="highlight-pill">Keine Datenerhebung · Kein Tracking · 100 % lokal auf dem Gerät</span>
-
-        <p>
-          Der Schutz deiner persönlichen Daten hat für <strong>FlashDrill</strong> höchste
+      border: 1px solid rgba(166
