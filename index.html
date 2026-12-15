@@ -283,4 +283,242 @@
     .highlight-pill {
       display: inline-block;
       background: rgba(166, 255, 0, 0.14);
-      border: 1px solid rgba(166
+      border: 1px solid rgba(166, 255, 0, 0.45);
+      color: var(--lime-accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+  </style>
+</head>
+<body>
+  <input type="radio" name="lang" id="lang-de" class="lang-radio" checked />
+  <input type="radio" name="lang" id="lang-en" class="lang-radio" />
+
+  <div class="container">
+    <!-- Navigation & Language Switcher -->
+    <div class="top-bar">
+      <nav class="nav-links">
+        <a href="#support-de" class="nav-pill lang-de">Support &amp; Hilfe</a>
+        <a href="#privacy-de" class="nav-pill lang-de">Datenschutz</a>
+        <a href="#support-en" class="nav-pill lang-en">Support &amp; Help</a>
+        <a href="#privacy-en" class="nav-pill lang-en">Privacy Policy</a>
+      </nav>
+
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <label for="lang-de" class="lang-btn">DE</label>
+        <label for="lang-en" class="lang-btn">EN</label>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="hero">
+      <img src="FlashDrillLogo.png" alt="FlashDrill Logo" class="logo-badge" />
+      <div class="hero-text">
+        <h1>FlashDrill</h1>
+        <span class="subtitle-badge lang-de">INDIVIDUAL- &amp; REAKTIONSTRAINER</span>
+        <span class="subtitle-badge lang-en">SOLO REACTION &amp; CUE TRAINER</span>
+      </div>
+    </header>
+
+    <!-- ==================== GERMAN CONTENT ==================== -->
+    <main class="lang-de">
+      <div class="section-label" id="support-de">SUPPORT &amp; HILFE</div>
+      <section class="card">
+        <h2>App-Support &amp; Kontakt</h2>
+        <p>
+          Du hast Fragen zu <strong>FlashDrill</strong>, Feedback zu neuen Funktionen oder benötigst Unterstützung bei der Einrichtung deines Trainings? Schreib mir gerne direkt eine E-Mail.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <strong>Direkter Entwickler-Support</strong><br />
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">Thomas Brokelmann · Antwort in der Regel innerhalb von 24–48 Stunden</span>
+          </div>
+          <a class="contact-btn" href="mailto:tbrokelmann@gmail.com?subject=FlashDrill%20Support">tbrokelmann@gmail.com</a>
+        </div>
+
+        <h3>Häufige Fragen (FAQ)</h3>
+
+        <details>
+          <summary>Wie funktioniert der Bewegungstrigger mit der Frontkamera?</summary>
+          <p>
+            Wähle unter <em>TIMING &amp; AUSLÖSER</em> den Modus <strong>Bewegung</strong>. Sobald du dich vor der Frontkamera bewegst oder winkst, erkennt die App die Veränderung im Bild und schaltet automatisch zum nächsten Reiz weiter. Nach Abschluss des Drills wird deine durchschnittliche Reaktionszeit angezeigt. Achte auf gute Beleuchtung und einen ruhigen Hintergrund.
+          </p>
+        </details>
+
+        <details>
+          <summary>Wie kann ich FlashDrill auf einem Fernseher oder Monitor anzeigen?</summary>
+          <p>
+            Aktiviere auf deinem iPhone oder iPad im Kontrollzentrum die <strong>Bildschirmsynchronisierung (AirPlay)</strong> oder verbinde dein Gerät per Kabel mit einem Monitor oder Beamer. Der aktive Reiz-Bildschirm wird dabei 1:1 großflächig gespiegelt.
+          </p>
+        </details>
+
+        <details>
+          <summary>Wie passe ich die Farbe von Zahlen und Pfeilen an?</summary>
+          <p>
+            Unter <em>ZAHLEN &amp; RICHTUNGEN</em> kannst du unter <strong>Farbe für Zahlen &amp; Pfeile</strong> zwischen <em>Auto</em> (automatischer Kontrast), <em>Weiß</em> und <em>Schwarz</em> wählen – ideal für sehr helle oder individuelle Hintergrundfarben.
+          </p>
+        </details>
+
+        <details>
+          <summary>Wie lösche ich eigene Farben oder gespeicherte Drills?</summary>
+          <p>
+            Tippe über den Farben bzw. gespeicherten Drills auf <strong>Bearbeiten</strong> (oder halte das jeweilige Element kurz gedrückt), um eigene Farbfelder oder gespeicherte Drill-Setups wieder zu entfernen.
+          </p>
+        </details>
+      </section>
+
+      <div class="section-label" id="privacy-de">DATENSCHUTZERKLÄRUNG</div>
+      <section class="card">
+        <h2>Datenschutzerklärung für FlashDrill</h2>
+        <span class="highlight-pill">Keine Datenerhebung · Kein Tracking · Lokal auf dem Gerät</span>
+
+        <p>
+          Der Schutz deiner persönlichen Daten hat für <strong>FlashDrill</strong> höchste Priorität. Die App wurde so entwickelt, dass sie vollständig ohne Benutzerkonto, ohne Cloud-Anbindung und ohne Analyse- oder Werbe-Tracker auskommt.
+        </p>
+
+        <h3>1. Verantwortlicher</h3>
+        <p>
+          Thomas Brokelmann<br />
+          E-Mail: <a href="mailto:tbrokelmann@gmail.com" style="color: var(--cyan-accent);">tbrokelmann@gmail.com</a>
+        </p>
+
+        <h3>2. Erhebung und Verarbeitung personenbezogener Daten</h3>
+        <p>
+          <strong>FlashDrill erhebt, speichert oder überträgt keinerlei personenbezogene Daten an externe Server oder Dritte.</strong>
+        </p>
+        <ul>
+          <li><strong>Lokale Einstellungen:</strong> Deine gewählten Farben, eigenen Farbwerte, Spracheinstellungen und gespeicherten Drills werden ausschließlich lokal im geschützten App-Speicher (<code>UserDefaults</code>) deines iPhones oder iPads abgelegt.</li>
+          <li><strong>Frontkamera (Bewegungstrigger):</strong> Wenn du den optionalen Modus <em>Bewegung</em> nutzt, fragt iOS einmalig deine Kamera-Berechtigung ab. Die Kamerabilder werden ausschließlich in Echtzeit im Arbeitsspeicher deines Geräts auf Helligkeits-/Bewegungsänderungen ausgewertet. Es werden keine Fotos, Videos oder biometrischen Gesichtsdaten aufgenommen, gespeichert oder versendet.</li>
+          <li><strong>Audio &amp; Sprachausgabe:</strong> Signaltöne und Sprachansagen werden vollständig lokal über die Systemfunktionen von iOS/iPadOS erzeugt.</li>
+          <li><strong>Keine Analyse- oder Werbedienste:</strong> Es sind keine Drittanbieter-SDKs für Tracking, Werbung oder Nutzungsstatistiken integriert.</li>
+        </ul>
+
+        <h3>3. Kontaktaufnahme per E-Mail</h3>
+        <p>
+          Wenn du per E-Mail Kontakt mit dem Support aufnimmst, werden deine E-Mail-Adresse und deine Nachricht ausschließlich zur Bearbeitung deiner Anfrage verwendet und nicht an Dritte weitergegeben.
+        </p>
+
+        <h3>4. Deine Rechte &amp; Datenlöschung</h3>
+        <p>
+          Da alle App-Daten ausschließlich lokal auf deinem Gerät gespeichert sind, hast du jederzeit die volle Kontrolle: Du kannst einzelne Farben oder Drills direkt in der App löschen oder durch Deinstallation von FlashDrill sämtliche gespeicherten Einstellungen restlos vom Gerät entfernen.
+        </p>
+
+        <p style="margin-top: 16px; font-size: 0.85rem; color: var(--text-muted);">
+          Stand: Dezember 2026
+        </p>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH CONTENT ==================== -->
+    <main class="lang-en">
+      <div class="section-label" id="support-en">SUPPORT &amp; HELP</div>
+      <section class="card">
+        <h2>App Support &amp; Contact</h2>
+        <p>
+          Have questions about <strong>FlashDrill</strong>, ideas for new features, or need help setting up your drills? Feel free to reach out directly via email.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <strong>Direct Developer Support</strong><br />
+            <span style="color: var(--text-secondary); font-size: 0.9rem;">Thomas Brokelmann · Typical response time within 24–48 hours</span>
+          </div>
+          <a class="contact-btn" href="mailto:tbrokelmann@gmail.com?subject=FlashDrill%20Support">tbrokelmann@gmail.com</a>
+        </div>
+
+        <h3>Frequently Asked Questions (FAQ)</h3>
+
+        <details>
+          <summary>How does the front-camera motion trigger work?</summary>
+          <p>
+            Select <strong>Motion</strong> under <em>TIMING &amp; TRIGGER</em>. Whenever you move or wave in front of the front camera, FlashDrill detects the motion and advances to the next cue automatically. Your average reaction time is displayed at the end of the session. For best results, train in good lighting against a calm background.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I mirror FlashDrill onto a TV or external monitor?</summary>
+          <p>
+            Open Control Center on your iPhone or iPad and enable <strong>Screen Mirroring (AirPlay)</strong>, or connect your device via cable to a monitor or projector. Your active cue screen will be mirrored 1:1 onto the larger display.
+          </p>
+        </details>
+
+        <details>
+          <summary>How can I change the color of numbers and arrows?</summary>
+          <p>
+            Under <em>NUMBERS &amp; DIRECTIONS</em>, set <strong>Number &amp; arrow color</strong> to <em>Auto</em> (automatic contrast), <em>White</em>, or <em>Black</em>—ideal when using bright or custom background colors.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I delete custom colors or saved drills?</summary>
+          <p>
+            Tap <strong>Edit</strong> above the color grid or saved drills bar (or press and hold any item) to remove custom colors or saved drill setups.
+          </p>
+        </details>
+      </section>
+
+      <div class="section-label" id="privacy-en">PRIVACY POLICY</div>
+      <section class="card">
+        <h2>Privacy Policy for FlashDrill</h2>
+        <span class="highlight-pill">No Data Collection · No Tracking · On-Device Only</span>
+
+        <p>
+          Protecting your privacy is a core principle of <strong>FlashDrill</strong>. The app works completely without user accounts, cloud servers, analytics, or advertising trackers.
+        </p>
+
+        <h3>1. Controller</h3>
+        <p>
+          Thomas Brokelmann<br />
+          Email: <a href="mailto:tbrokelmann@gmail.com" style="color: var(--cyan-accent);">tbrokelmann@gmail.com</a>
+        </p>
+
+        <h3>2. Data Collection and Processing</h3>
+        <p>
+          <strong>FlashDrill does not collect, store, or transmit any personal data to external servers or third parties.</strong>
+        </p>
+        <ul>
+          <li><strong>Local Preferences:</strong> Your selected colors, custom swatches, language choice, and saved drills are stored exclusively on your iPhone or iPad using local app storage (<code>UserDefaults</code>).</li>
+          <li><strong>Front Camera (Motion Trigger):</strong> When you choose the optional <em>Motion</em> trigger mode, iOS asks for camera permission. Camera frames are analyzed transiently in real time in your device's memory solely to detect motion changes. No photos, videos, or facial/biometric data are ever recorded, saved, or transmitted.</li>
+          <li><strong>Audio &amp; Speech Synthesis:</strong> Beep cues and spoken voice prompts are generated locally on your device using built-in iOS/iPadOS system frameworks.</li>
+          <li><strong>No Analytics or Ad SDKs:</strong> FlashDrill contains no third-party tracking, advertising, or analytics libraries.</li>
+        </ul>
+
+        <h3>3. Support Emails</h3>
+        <p>
+          If you contact support via email, your email address and message are used solely to respond to your inquiry and are never shared with third parties.
+        </p>
+
+        <h3>4. Your Rights &amp; Data Deletion</h3>
+        <p>
+          Because all app data resides locally on your device, you remain in full control at all times. You can delete individual custom colors or saved drills inside the app, or remove all stored preferences by uninstalling FlashDrill.
+        </p>
+
+        <p style="margin-top: 16px; font-size: 0.85rem; color: var(--text-muted);">
+          Last updated: December 2026
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 FlashDrill · Thomas Brokelmann
+    </footer>
+  </div>
+
+  <script>
+    if (window.location.hash.indexOf('en') !== -1) {
+      document.getElementById('lang-en').checked = true;
+    }
+  </script>
+</body>
+</html>
