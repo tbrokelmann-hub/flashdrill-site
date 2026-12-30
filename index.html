@@ -67,7 +67,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       flex-wrap: wrap;
     }
 
@@ -108,6 +108,36 @@
       border-radius: 7px;
       cursor: pointer;
       user-select: none;
+    }
+
+    /* Header Banner */
+    .header-banner {
+      position: relative;
+      width: 100%;
+      height: 180px;
+      margin-bottom: 18px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-elevated);
+    }
+
+    .header-banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .header-banner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(8, 20, 30, 0.12) 0%,
+        rgba(8, 20, 30, 0.82) 100%
+      );
     }
 
     /* Header */
@@ -298,6 +328,20 @@
       color: var(--text-muted);
       font-size: 0.84rem;
     }
+
+    @media (max-width: 600px) {
+      .header-banner {
+        height: 130px;
+      }
+
+      .hero {
+        padding: 16px;
+      }
+
+      .hero-text h1 {
+        font-size: 1.65rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -318,6 +362,11 @@
         <label for="lang-de" class="lang-btn">DE</label>
         <label for="lang-en" class="lang-btn">EN</label>
       </div>
+    </div>
+
+    <!-- Header Banner -->
+    <div class="header-banner" aria-hidden="true">
+      <img src="FlashDrillHeader.jpg" alt="" />
     </div>
 
     <!-- Header -->
